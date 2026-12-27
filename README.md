@@ -15,6 +15,11 @@
 
 </div>
 
+> [!WARNING]
+> **This is Matrixx v1 (deprecated).** This version is no longer maintained, and development efforts have moved to **Matrixx v2** at [klpanagi/opencode-matrixx-2](https://github.com/klpanagi/opencode-matrixx-2).
+>
+> Please use v2 for new installations and ongoing updates.
+
 ---
 
 ## Why Matrixx?
